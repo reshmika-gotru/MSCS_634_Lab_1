@@ -1,0 +1,81 @@
+Order ID,Order Date,Customer Name,Category,Sales,Profit,Quantity,Region
+1001,2025-03-02,Lily,Furniture,1690,255,3,West
+1002,2025-03-20,Sara,Technology,746,134,5,Central
+1003,2025-02-18,Chris,Furniture,1396,335,4,East
+1004,2025-01-25,David,Furniture,2263,199,2,West
+1005,2025-03-21,David,Technology,2394,548,5,West
+1006,2025-02-02,John,Furniture,585,103,7,West
+1007,2025-04-06,Brian,Furniture,864,164,6,West
+1008,2025-03-20,Emma,Technology,606,138,1,South
+1009,2025-03-15,Olivia,Technology,1395,277,1,South
+1010,2025-01-27,James,Furniture,1794,318,1,East
+1011,2025-03-01,Daniel,Technology,1542,314,7,Central
+1012,2025-01-15,Anna,Furniture,843,117,5,East
+1013,2025-03-14,Olivia,Office Supplies,945,97,5,East
+1014,2025-01-15,David,Furniture,664,56,7,West
+1015,2025-02-15,Emma,Furniture,1816,362,5,South
+1016,2025-02-09,Laura,Technology,1673,157,8,Central
+1017,2025-01-16,Emma,Office Supplies,2349,586,1,Central
+1018,2025-01-03,Brian,Technology,2168,181,3,Central
+1019,2025-01-09,Brian,Furniture,383,82,6,East
+1020,2025-03-07,Tom,Office Supplies,1671,216,1,East
+1021,2025-02-19,Sophia,Technology,1707,344,8,Central
+1022,2025-02-02,Sara,Technology,1359,196,1,South
+1023,2025-03-08,James,Technology,2365,213,8,Central
+1024,2025-02-27,John,Furniture,1720,331,3,Central
+1025,2025-03-11,Alex,Technology,1445,357,3,West
+1026,2025-04-03,Mike,Furniture,697,113,7,West
+1027,2025-03-18,Mike,Technology,390,60,8,East
+1028,2025-01-07,James,Furniture,2072,340,1,West
+1029,2025-02-26,Lily,Technology,1161,265,5,Central
+1030,2025-03-23,Mike,Furniture,821,97,8,East
+1031,2025-01-20,Lily,Office Supplies,168,29,4,East
+1032,2025-02-26,Grace,Office Supplies,1418,307,1,West
+1033,2025-03-28,Kevin,Office Supplies,1942,434,4,West
+1034,2025-03-31,James,Office Supplies,1234,240,2,East
+1035,2025-02-04,Alex,Technology,170,29,4,Central
+1036,2025-03-26,Sophia,Office Supplies,1667,212,3,South
+1037,2025-03-11,Robert,Furniture,447,68,4,Central
+1038,2025-04-06,Lily,Furniture,2203,232,6,South
+1039,2025-03-02,Chris,Office Supplies,588,137,7,East
+1040,2025-01-25,Robert,Furniture,444,45,3,Central
+1041,2025-01-03,Robert,Office Supplies,1615,218,7,South
+1042,2025-02-23,Sophia,Furniture,785,76,6,East
+1043,2025-01-25,Emma,Office Supplies,648,107,7,Central
+1044,2025-01-19,Emma,Technology,1600,299,3,East
+1045,2025-03-10,Alex,Furniture,2046,318,7,East
+1046,2025-02-14,Grace,Furniture,2260,556,7,West
+1047,2025-03-21,Sophia,Furniture,276,31,6,West
+1048,2025-02-23,Sara,Office Supplies,1521,349,7,Central
+1049,2025-01-08,Mike,Furniture,405,93,7,Central
+1050,2025-01-15,Sophia,Office Supplies,2441,239,6,South
+1051,2025-04-10,Chris,Office Supplies,1264,202,2,South
+1052,2025-03-14,Brian,Technology,156,24,1,Central
+1053,2025-01-11,Grace,Furniture,946,214,7,East
+1054,2025-02-05,David,Technology,1424,306,7,South
+1055,2025-02-12,Brian,Office Supplies,919,130,6,South
+1056,2025-01-19,Robert,Office Supplies,1211,274,3,South
+1057,2025-01-06,Chris,Technology,2280,398,7,East
+1058,2025-03-15,Emma,Furniture,1680,393,1,South
+1059,2025-02-17,Tom,Office Supplies,926,228,6,Central
+1060,2025-02-26,Daniel,Office Supplies,1511,269,8,East
+1061,2025-03-22,Grace,Office Supplies,2369,534,7,East
+1062,2025-01-29,Daniel,Technology,1288,257,2,South
+1063,2025-04-03,John,Furniture,1648,307,7,South
+1064,2025-01-26,Sara,Furniture,2038,365,3,East
+1065,2025-03-23,Kevin,Furniture,625,139,4,West
+1066,2025-02-19,Sara,Office Supplies,1616,226,1,East
+1067,2025-01-09,Sophia,Furniture,238,55,8,West
+1068,2025-02-26,Brian,Office Supplies,2104,194,3,East
+1069,2025-04-02,Sara,Office Supplies,1185,124,2,East
+1070,2025-02-28,Anna,Technology,2298,298,8,East
+1071,2025-02-20,Sophia,Technology,1094,237,5,West
+1072,2025-03-18,Tom,Technology,1764,263,1,Central
+1073,2025-03-15,John,Technology,971,227,8,West
+1074,2025-03-03,Sara,Technology,1641,376,1,East
+1075,2025-02-24,Robert,Technology,540,75,7,South
+1076,2025-02-17,Laura,Furniture,1800,181,3,South
+1077,2025-04-08,Tom,Technology,1754,349,6,East
+1078,2025-02-28,Daniel,Technology,1457,202,7,West
+1079,2025-01-17,Chris,Office Supplies,1484,220,5,South
+1080,2025-01-12,Sophia,Office Supplies,1547,280,5,West
